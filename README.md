@@ -1680,6 +1680,7 @@ ProlificDreamer | DreamFusion | Magic3D | SJC | Latent-NeRF | Fantasia3D | TextM
 
 - [Ai3DSculpt](https://ai3dsculpt.com/) is a 60-second browser-based photo/PNG to 3D model generator (20 free signup credits = 1 free Fast Draft, no credit card required) exporting watertight STL for 3D printing alongside textured GLB, OBJ, and USDZ ([PNG to 3D](https://ai3dsculpt.com/png-to-3d)).
 - [TripoSR AI](https://www.triposrai.com/) provides open-source single-image 3D reconstruction guides, a [TripoSR ComfyUI Workflow Generator](https://www.triposrai.com/tools/triposr-comfyui-workflow-generator/), and 100% free local-browser 3D file converters ([GLB to OBJ](https://www.triposrai.com/tools/convert/glb-to-obj/), [PLY to STL](https://www.triposrai.com/tools/convert/ply-to-stl/)) with zero server uploads.
+- [Mint](https://mint.gg/) generates and revises static 3D models from text prompts or reference images in a chat workflow, with GLB download ([guide](https://docs.mint.gg/create-with-chat)). Requires an account; generation uses Mint Credits.
 
 ## Credits
 
