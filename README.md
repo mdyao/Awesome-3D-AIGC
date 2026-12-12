@@ -527,6 +527,16 @@ By leveraging the text-to-image diffusion priors, score distillation can synthes
 
   [📄 Paper](https://arxiv.org/pdf/2407.02040) | [🌐 Project Page](https://sites.google.com/view/scaledreamer-release/) | [💻 Code](https://github.com/theEricMa/ScaleDreamer)
 
+  ### 33. GALA: Geometry-Aware Language Model for Controllable Object Arrangement [SIGGRAPH Asia 2026]
+
+**Authors**: Chucheng Xiang, Runze Wang, Zhi Deng, Ruchao Bao, Yuanwei Zhang, Yuxuan Xie, Hanliu Wang, Liangzhen Fei, Wenzheng Wu, Cheng Wan, Peifeng Li, Zhongyuan Liu, Ligang Liu
+
+<details span>
+<summary><b>Abstract</b></summary>
+Reasoning about fine-grained placement constraints, such as support and containment, is essential for realistic 3D scene creation. It remains a significant challenge for existing methods that rely on simplified object representations like oriented bounding box (OBB), which are blind to the detailed geometry. To address this limitation, we introduce GALA, a geometry-aware language model with explicit point cloud perception for controllable object placement. Our model performs autoregressively by predicting the 6D pose of one target object at a time conditioned on the scene context and placement instruction. We utilize a two-stage training strategy: the first stage aligns geometric and textual modalities through pretraining tasks, and the second stage fine-tunes the model for placement. To facilitate this task, we also curate a multi-source scene dataset covering diverse room types and fine-grained furniture arrangements, which is open-sourced for community benefit. Experiments on our benchmark show our model significantly outperforms baselines without explicit geometric reasoning. We further develop a multi-stage plan-place-verify agent pipeline that uses the model for text-driven scene generation.
+</details>
+
+  [📄 Paper](https://arxiv.org/abs/2610.28280) | [🌐 Project Page](https://xccelephant.github.io/paper/gala/) | [💻 Code](https://github.com/xccElephant/GALA) | [🤗 Hugging Face](https://huggingface.co/ChuchengXiang/GALA-0.7B)
 
 <br>
 
