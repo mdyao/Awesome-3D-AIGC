@@ -1692,6 +1692,7 @@ ProlificDreamer | DreamFusion | Magic3D | SJC | Latent-NeRF | Fantasia3D | TextM
 - [TripoSR AI](https://www.triposrai.com/) provides open-source single-image 3D reconstruction guides, a [TripoSR ComfyUI Workflow Generator](https://www.triposrai.com/tools/triposr-comfyui-workflow-generator/), and 100% free local-browser 3D file converters ([GLB to OBJ](https://www.triposrai.com/tools/convert/glb-to-obj/), [PLY to STL](https://www.triposrai.com/tools/convert/ply-to-stl/)) with zero server uploads.
 - [Mint](https://mint.gg/) generates and revises static 3D models from text prompts or reference images in a chat workflow, with GLB download ([guide](https://docs.mint.gg/create-with-chat)). Requires an account; generation uses Mint Credits.
 - [Modelfy 3D](https://modelfy.art/) is a browser-based AI image-to-3D and text-to-3D model generator converting a single photo or text prompt into textured 3D meshes with downloadable GLB, OBJ, STL, and USDZ exports for 3D printing and game assets.
+- [BlenderAPI](https://blenderapi.com/mcp) provides a remote MCP server (Streamable HTTP) and REST API for headless rendering with Blender 5.3 Cycles on NVIDIA GPUs, with upfront per-frame spending caps and SHA-256 verification of rendered frames.
 
 ## Credits
 
